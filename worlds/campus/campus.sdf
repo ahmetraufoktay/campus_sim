@@ -1,0 +1,2447 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="davutpasa_world">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 100 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="davutpasa_campus">
+      <static>true</static>
+      <pose>0 0 -50 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>campus.obj</uri>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>campus.obj</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <!-- TREES BEGIN -->
+    <!-- add_trees.py | seed=42 | origin lat=41.0257000 lon=28.8915400 | campus pose=(0,0,-50,yaw=0) | n=400 -->
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0001</name>
+      <pose>642.024 -156.465 -41.000 0 0 1.9671</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0002</name>
+      <pose>637.690 -145.500 -41.000 0 0 2.2367</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0003</name>
+      <pose>638.453 -136.071 -41.207 0 0 1.0180</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0004</name>
+      <pose>637.687 -115.689 -41.899 0 0 -2.5836</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0005</name>
+      <pose>635.645 -103.967 -42.210 0 0 -1.2987</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0006</name>
+      <pose>627.077 215.341 -42.906 0 0 0.9611</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0007</name>
+      <pose>608.009 167.127 -41.213 0 0 -1.5908</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0008</name>
+      <pose>594.934 168.840 -40.092 0 0 -1.1079</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0009</name>
+      <pose>581.013 135.621 -39.540 0 0 -2.3838</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0010</name>
+      <pose>581.442 127.907 -40.094 0 0 0.9587</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0011</name>
+      <pose>581.014 119.758 -40.566 0 0 0.9278</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0012</name>
+      <pose>621.535 -84.677 -42.815 0 0 1.1792</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0013</name>
+      <pose>612.960 -84.889 -42.453 0 0 -2.3740</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0014</name>
+      <pose>608.458 -76.106 -41.988 0 0 2.2511</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0015</name>
+      <pose>621.965 -108.677 -42.796 0 0 -0.1990</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0016</name>
+      <pose>611.031 -116.827 -41.684 0 0 0.6685</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0017</name>
+      <pose>625.393 -132.032 -41.496 0 0 0.2345</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0018</name>
+      <pose>625.604 -140.826 -41.000 0 0 -2.5969</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0019</name>
+      <pose>620.798 -307.126 -40.891 0 0 -0.5871</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0020</name>
+      <pose>605.412 -310.690 -39.530 0 0 -3.0062</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0021</name>
+      <pose>601.725 -312.271 -39.581 0 0 -2.4749</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0022</name>
+      <pose>598.937 -319.129 -39.803 0 0 1.9794</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0023</name>
+      <pose>598.081 -326.632 -40.045 0 0 1.5538</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0024</name>
+      <pose>604.724 -318.271 -39.775 0 0 2.1262</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0025</name>
+      <pose>606.018 -323.414 -39.941 0 0 -2.4973</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0026</name>
+      <pose>606.018 -331.562 -40.205 0 0 -0.9563</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0027</name>
+      <pose>607.086 -339.911 -40.475 0 0 1.8966</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0028</name>
+      <pose>606.448 -352.991 -40.898 0 0 -1.8284</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0029</name>
+      <pose>600.444 -362.421 -41.608 0 0 -2.4255</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0030</name>
+      <pose>603.662 -371.415 -42.330 0 0 -0.4084</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0031</name>
+      <pose>604.300 -376.135 -42.537 0 0 -0.3401</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0032</name>
+      <pose>606.022 -380.843 -42.837 0 0 -2.8158</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0033</name>
+      <pose>614.810 -415.140 -46.503 0 0 1.0535</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0034</name>
+      <pose>-403.928 236.420 3.227 0 0 -2.4524</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0035</name>
+      <pose>-399.222 242.890 3.429 0 0 2.6660</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0036</name>
+      <pose>-394.516 249.359 3.418 0 0 2.7586</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0037</name>
+      <pose>-389.810 255.829 3.208 0 0 2.9031</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0038</name>
+      <pose>-385.104 262.298 3.071 0 0 1.0949</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0039</name>
+      <pose>-380.398 268.768 4.311 0 0 2.5260</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0040</name>
+      <pose>-375.692 275.237 5.551 0 0 0.3759</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0041</name>
+      <pose>-370.986 281.707 6.524 0 0 -2.2797</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0042</name>
+      <pose>-366.280 288.176 7.354 0 0 -2.9696</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0043</name>
+      <pose>-361.574 294.646 8.094 0 0 -1.4931</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0044</name>
+      <pose>-356.868 301.115 8.512 0 0 -0.9554</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0045</name>
+      <pose>-352.163 307.585 8.931 0 0 2.8419</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0046</name>
+      <pose>-347.457 314.054 9.349 0 0 0.9277</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0047</name>
+      <pose>-342.751 320.524 9.768 0 0 -2.9551</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0048</name>
+      <pose>-338.045 326.993 10.372 0 0 -2.9805</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0049</name>
+      <pose>-333.339 333.463 11.209 0 0 0.2958</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0050</name>
+      <pose>-232.726 -201.407 5.577 0 0 0.8286</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0051</name>
+      <pose>-238.995 -196.437 5.629 0 0 1.2914</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0052</name>
+      <pose>-245.264 -191.467 5.682 0 0 -1.9449</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0053</name>
+      <pose>-251.533 -186.497 5.975 0 0 1.6757</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0054</name>
+      <pose>-257.802 -181.527 6.296 0 0 -2.2300</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0055</name>
+      <pose>-264.071 -176.557 6.617 0 0 1.1913</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0056</name>
+      <pose>-270.340 -171.587 6.847 0 0 0.3966</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0057</name>
+      <pose>-276.609 -166.617 6.631 0 0 -1.8562</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0058</name>
+      <pose>-282.878 -161.647 6.415 0 0 -0.2789</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0059</name>
+      <pose>-289.146 -156.677 6.199 0 0 -0.7964</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0060</name>
+      <pose>-295.415 -151.707 5.983 0 0 0.8676</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0061</name>
+      <pose>-301.684 -146.737 5.767 0 0 1.2752</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0062</name>
+      <pose>-307.953 -141.766 5.551 0 0 -2.8188</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0063</name>
+      <pose>-314.222 -136.796 5.241 0 0 3.1337</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0064</name>
+      <pose>-32.493 -88.343 7.662 0 0 -1.1598</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0065</name>
+      <pose>-26.321 -93.433 7.497 0 0 -0.9376</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0066</name>
+      <pose>-20.149 -98.523 7.332 0 0 1.1791</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0067</name>
+      <pose>-13.977 -103.612 7.168 0 0 -0.2242</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0068</name>
+      <pose>-7.805 -108.702 6.795 0 0 1.3620</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0069</name>
+      <pose>-1.632 -113.792 6.366 0 0 2.3898</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0070</name>
+      <pose>4.540 -118.882 5.937 0 0 -0.4672</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0071</name>
+      <pose>10.712 -123.972 5.508 0 0 2.8031</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0072</name>
+      <pose>16.884 -129.061 5.079 0 0 -2.6909</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0073</name>
+      <pose>23.056 -134.151 4.649 0 0 3.0186</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0074</name>
+      <pose>29.228 -139.241 4.220 0 0 -0.2267</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0075</name>
+      <pose>35.400 -144.331 3.613 0 0 1.9330</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0076</name>
+      <pose>41.572 -149.421 3.362 0 0 2.4523</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0077</name>
+      <pose>47.744 -154.510 2.933 0 0 -1.1893</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0078</name>
+      <pose>53.916 -159.600 2.504 0 0 -1.4385</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0079</name>
+      <pose>60.088 -164.690 2.311 0 0 -3.0226</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0080</name>
+      <pose>66.260 -169.780 2.411 0 0 -1.7073</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0081</name>
+      <pose>72.432 -174.869 2.238 0 0 -0.9541</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0082</name>
+      <pose>78.536 -180.037 1.998 0 0 0.4808</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0083</name>
+      <pose>84.430 -185.447 1.726 0 0 -2.3210</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0084</name>
+      <pose>90.158 -191.024 1.430 0 0 1.8713</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0085</name>
+      <pose>95.625 -196.864 1.098 0 0 -1.5829</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0086</name>
+      <pose>100.854 -202.902 0.779 0 0 1.5533</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0087</name>
+      <pose>105.604 -209.340 0.428 0 0 -1.1970</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0088</name>
+      <pose>110.128 -215.932 -0.192 0 0 0.8176</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0089</name>
+      <pose>114.388 -222.703 -0.813 0 0 -0.2852</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0090</name>
+      <pose>118.459 -229.585 -1.432 0 0 -2.8682</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0091</name>
+      <pose>122.317 -236.594 -1.918 0 0 1.0534</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0092</name>
+      <pose>126.175 -243.602 -2.310 0 0 -3.0389</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0093</name>
+      <pose>130.033 -250.610 -2.935 0 0 0.3528</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0094</name>
+      <pose>133.891 -257.618 -3.658 0 0 2.3036</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0095</name>
+      <pose>137.749 -264.627 -4.381 0 0 0.0601</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0096</name>
+      <pose>141.607 -271.635 -5.103 0 0 2.9161</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0097</name>
+      <pose>145.465 -278.643 -5.826 0 0 2.1355</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0098</name>
+      <pose>149.323 -285.651 -6.549 0 0 2.0575</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0099</name>
+      <pose>153.181 -292.660 -7.163 0 0 0.4672</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0100</name>
+      <pose>614.728 161.773 -41.789 0 0 2.7767</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0101</name>
+      <pose>614.789 153.773 -41.794 0 0 2.0445</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0102</name>
+      <pose>614.850 145.773 -41.799 0 0 1.3298</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0103</name>
+      <pose>614.911 137.774 -41.956 0 0 2.8473</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0104</name>
+      <pose>614.971 129.774 -42.476 0 0 -2.2841</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0105</name>
+      <pose>615.032 121.774 -42.996 0 0 1.2228</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0106</name>
+      <pose>615.093 113.774 -43.516 0 0 0.2709</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0107</name>
+      <pose>615.154 105.775 -43.913 0 0 -0.9762</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0108</name>
+      <pose>615.214 97.775 -43.915 0 0 -2.8582</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0109</name>
+      <pose>615.275 89.775 -43.918 0 0 -3.0537</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0110</name>
+      <pose>615.336 81.775 -43.920 0 0 -0.6072</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0111</name>
+      <pose>615.397 73.776 -44.000 0 0 -2.5615</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0112</name>
+      <pose>615.458 65.776 -44.000 0 0 2.2871</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0113</name>
+      <pose>615.518 57.776 -44.000 0 0 1.7947</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0114</name>
+      <pose>615.579 49.776 -44.000 0 0 0.1249</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0115</name>
+      <pose>615.640 41.776 -43.933 0 0 -1.5351</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0116</name>
+      <pose>615.701 33.777 -43.936 0 0 1.1687</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0117</name>
+      <pose>615.761 25.777 -43.938 0 0 -2.5115</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0118</name>
+      <pose>615.822 17.777 -43.941 0 0 1.8641</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0119</name>
+      <pose>615.883 9.777 -44.057 0 0 1.5612</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0120</name>
+      <pose>615.944 1.778 -44.054 0 0 -2.3248</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0121</name>
+      <pose>616.005 -6.222 -44.051 0 0 -0.9899</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0122</name>
+      <pose>616.065 -14.222 -44.049 0 0 0.2557</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0123</name>
+      <pose>621.434 -286.031 -41.628 0 0 0.1154</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0124</name>
+      <pose>618.372 -278.641 -41.605 0 0 0.7723</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0125</name>
+      <pose>615.310 -271.250 -41.499 0 0 -3.0293</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0126</name>
+      <pose>621.966 -270.736 -42.169 0 0 -3.0590</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0127</name>
+      <pose>615.663 -263.512 -41.795 0 0 -1.0535</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0128</name>
+      <pose>612.898 -256.005 -41.390 0 0 0.9103</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0129</name>
+      <pose>610.134 -248.498 -40.911 0 0 0.6902</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0130</name>
+      <pose>607.369 -240.990 -40.431 0 0 -1.9740</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0131</name>
+      <pose>604.605 -233.483 -39.951 0 0 -0.3841</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0132</name>
+      <pose>601.840 -225.976 -39.681 0 0 -2.7333</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0133</name>
+      <pose>598.891 -218.547 -39.428 0 0 2.5153</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0134</name>
+      <pose>595.424 -211.337 -39.131 0 0 2.9906</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0135</name>
+      <pose>591.958 -204.127 -38.834 0 0 -0.9959</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0136</name>
+      <pose>588.491 -196.917 -38.836 0 0 1.5227</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0137</name>
+      <pose>585.024 -189.708 -39.000 0 0 -1.2496</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0138</name>
+      <pose>581.558 -182.498 -39.000 0 0 1.7331</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0139</name>
+      <pose>578.091 -175.288 -39.000 0 0 1.1134</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0140</name>
+      <pose>574.625 -168.078 -39.000 0 0 2.1578</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0141</name>
+      <pose>571.158 -160.868 -39.000 0 0 -2.2269</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0142</name>
+      <pose>567.691 -153.658 -38.631 0 0 -2.3634</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0143</name>
+      <pose>563.869 -146.640 -38.140 0 0 -0.6270</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0144</name>
+      <pose>559.742 -139.787 -37.609 0 0 0.0831</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0145</name>
+      <pose>555.615 -132.934 -36.640 0 0 -1.1711</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0146</name>
+      <pose>551.488 -126.080 -35.667 0 0 -1.6096</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0147</name>
+      <pose>547.361 -119.227 -34.693 0 0 -1.4412</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0148</name>
+      <pose>543.235 -112.373 -33.890 0 0 3.1312</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0149</name>
+      <pose>539.108 -105.520 -33.093 0 0 -1.7259</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0150</name>
+      <pose>534.981 -98.666 -32.296 0 0 0.2792</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0151</name>
+      <pose>530.854 -91.813 -31.499 0 0 1.9990</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0152</name>
+      <pose>526.727 -84.960 -30.702 0 0 -3.0102</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0153</name>
+      <pose>522.704 -78.046 -29.756 0 0 0.8599</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0154</name>
+      <pose>518.787 -71.071 -28.686 0 0 -0.5184</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0155</name>
+      <pose>514.869 -64.095 -27.678 0 0 -0.2909</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0156</name>
+      <pose>510.952 -57.120 -26.671 0 0 0.0621</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0157</name>
+      <pose>507.035 -50.145 -25.664 0 0 -1.9024</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0158</name>
+      <pose>503.117 -43.170 -24.900 0 0 -2.4009</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0159</name>
+      <pose>499.200 -36.194 -24.344 0 0 3.0239</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0160</name>
+      <pose>495.283 -29.219 -23.788 0 0 -2.0339</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0161</name>
+      <pose>491.395 -22.227 -23.240 0 0 1.6886</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0162</name>
+      <pose>487.573 -15.199 -22.738 0 0 -2.8277</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0163</name>
+      <pose>483.752 -8.171 -22.437 0 0 -1.0000</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0164</name>
+      <pose>482.512 -0.293 -22.883 0 0 -2.1818</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0165</name>
+      <pose>481.411 7.631 -23.369 0 0 0.8964</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0166</name>
+      <pose>480.311 15.555 -23.660 0 0 -0.6277</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0167</name>
+      <pose>480.504 23.502 -23.701 0 0 -1.0177</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0168</name>
+      <pose>481.326 31.459 -23.877 0 0 0.1483</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0169</name>
+      <pose>484.029 38.881 -24.390 0 0 3.0296</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0170</name>
+      <pose>485.901 -48.887 -20.291 0 0 -1.5191</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0171</name>
+      <pose>489.991 -55.762 -21.565 0 0 -2.8161</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0172</name>
+      <pose>494.082 -62.637 -22.839 0 0 0.2332</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0173</name>
+      <pose>498.172 -69.513 -24.114 0 0 -0.8912</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0174</name>
+      <pose>502.262 -76.388 -25.315 0 0 -0.9019</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0175</name>
+      <pose>506.352 -83.263 -26.589 0 0 0.7295</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0176</name>
+      <pose>510.442 -90.139 -27.910 0 0 -0.8508</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0177</name>
+      <pose>514.533 -97.014 -29.252 0 0 0.5273</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0178</name>
+      <pose>518.623 -103.889 -30.620 0 0 -0.1834</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0179</name>
+      <pose>522.713 -110.765 -31.797 0 0 -1.5264</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0180</name>
+      <pose>526.803 -117.640 -32.498 0 0 -1.6104</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0181</name>
+      <pose>530.894 -124.515 -33.199 0 0 0.6642</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0182</name>
+      <pose>534.984 -131.391 -33.900 0 0 -0.9696</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0183</name>
+      <pose>539.074 -138.266 -34.602 0 0 -2.9233</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0184</name>
+      <pose>543.164 -145.141 -35.127 0 0 3.0691</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0185</name>
+      <pose>547.126 -152.090 -35.581 0 0 -1.2776</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0186</name>
+      <pose>551.014 -159.082 -36.022 0 0 1.3051</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0187</name>
+      <pose>554.902 -166.074 -36.462 0 0 1.0586</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0188</name>
+      <pose>558.790 -173.065 -36.824 0 0 1.0313</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0189</name>
+      <pose>562.678 -180.057 -37.038 0 0 2.3050</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0190</name>
+      <pose>566.566 -187.049 -37.253 0 0 1.2854</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0191</name>
+      <pose>570.454 -194.040 -37.467 0 0 1.2551</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0192</name>
+      <pose>573.851 -201.276 -37.299 0 0 1.4577</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0193</name>
+      <pose>577.065 -208.602 -37.557 0 0 1.8505</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0194</name>
+      <pose>580.279 -215.928 -37.833 0 0 1.6018</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0195</name>
+      <pose>583.493 -223.254 -38.108 0 0 -3.0317</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0196</name>
+      <pose>586.707 -230.580 -38.384 0 0 -0.8041</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0197</name>
+      <pose>589.921 -237.906 -38.659 0 0 -1.1299</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0198</name>
+      <pose>593.023 -245.272 -38.925 0 0 -1.4428</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0199</name>
+      <pose>595.232 -252.961 -39.172 0 0 0.6446</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0200</name>
+      <pose>597.441 -260.650 -39.456 0 0 -1.9944</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0201</name>
+      <pose>599.650 -268.339 -39.580 0 0 0.1653</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0202</name>
+      <pose>601.859 -276.028 -39.683 0 0 -2.6870</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0203</name>
+      <pose>603.704 -283.780 -39.841 0 0 -2.5265</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0204</name>
+      <pose>604.211 -291.764 -39.884 0 0 -0.2970</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0205</name>
+      <pose>604.717 -299.748 -39.752 0 0 1.2369</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0206</name>
+      <pose>10.297 -392.101 0.677 0 0 2.2205</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0207</name>
+      <pose>3.948 -387.233 0.992 0 0 2.6960</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0208</name>
+      <pose>-2.400 -382.365 1.153 0 0 0.5257</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0209</name>
+      <pose>-8.749 -377.497 1.311 0 0 2.5364</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0210</name>
+      <pose>-15.097 -372.629 1.573 0 0 2.5715</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0211</name>
+      <pose>-21.446 -367.761 2.002 0 0 -1.9871</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0212</name>
+      <pose>-27.794 -362.893 2.432 0 0 0.0858</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0213</name>
+      <pose>-34.143 -358.025 2.861 0 0 -2.2579</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0214</name>
+      <pose>-40.491 -353.157 2.516 0 0 0.8522</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0215</name>
+      <pose>-46.840 -348.289 1.814 0 0 -1.0364</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0216</name>
+      <pose>-53.188 -343.421 1.113 0 0 0.0059</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0217</name>
+      <pose>-59.537 -338.553 0.420 0 0 -0.2573</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0218</name>
+      <pose>-65.885 -333.686 -0.009 0 0 2.3448</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0219</name>
+      <pose>-72.234 -328.818 -0.439 0 0 -2.1659</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0220</name>
+      <pose>-78.582 -323.950 -0.868 0 0 2.8294</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0221</name>
+      <pose>-84.931 -319.082 -1.102 0 0 2.5574</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0222</name>
+      <pose>-91.279 -314.214 -0.987 0 0 2.4513</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0223</name>
+      <pose>-97.628 -309.346 -0.872 0 0 2.0469</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0224</name>
+      <pose>-103.976 -304.478 -0.758 0 0 -0.5634</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0225</name>
+      <pose>-110.325 -299.610 -0.456 0 0 -1.7621</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0226</name>
+      <pose>-116.673 -294.742 -0.069 0 0 2.2127</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0227</name>
+      <pose>-123.022 -289.874 0.750 0 0 0.7234</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0228</name>
+      <pose>-129.370 -285.006 1.606 0 0 -1.1261</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0229</name>
+      <pose>-135.719 -280.138 2.193 0 0 0.9217</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0230</name>
+      <pose>-142.067 -275.270 2.780 0 0 -2.9956</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0231</name>
+      <pose>-148.416 -270.402 3.413 0 0 2.9259</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0232</name>
+      <pose>-154.764 -265.535 4.023 0 0 2.3260</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0233</name>
+      <pose>-161.113 -260.667 4.541 0 0 2.9684</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0234</name>
+      <pose>-167.461 -255.799 5.128 0 0 0.1977</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0235</name>
+      <pose>-173.809 -250.931 5.715 0 0 1.0931</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0236</name>
+      <pose>-180.158 -246.063 6.122 0 0 1.3205</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0237</name>
+      <pose>-186.506 -241.195 6.437 0 0 -2.7197</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0238</name>
+      <pose>-192.855 -236.327 6.752 0 0 -0.4130</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0239</name>
+      <pose>-199.203 -231.459 6.967 0 0 0.2911</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0240</name>
+      <pose>-205.552 -226.591 6.809 0 0 2.0852</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0241</name>
+      <pose>-159.224 -187.015 7.188 0 0 0.0392</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0242</name>
+      <pose>-152.884 -191.895 7.302 0 0 2.6271</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0243</name>
+      <pose>-146.545 -196.775 7.155 0 0 -3.0574</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0244</name>
+      <pose>-140.206 -201.654 6.994 0 0 1.3892</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0245</name>
+      <pose>-133.866 -206.534 6.679 0 0 -1.0278</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0246</name>
+      <pose>-127.527 -211.414 6.211 0 0 2.1146</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0247</name>
+      <pose>-121.188 -216.294 5.352 0 0 1.6274</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0248</name>
+      <pose>-114.848 -221.173 4.493 0 0 -0.9567</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0249</name>
+      <pose>-108.509 -226.053 3.833 0 0 -2.1102</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0250</name>
+      <pose>-102.169 -230.933 3.039 0 0 -2.3862</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0251</name>
+      <pose>-95.830 -235.813 2.243 0 0 2.5755</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0252</name>
+      <pose>-89.491 -240.693 1.498 0 0 0.5722</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0253</name>
+      <pose>-83.151 -245.572 0.753 0 0 2.3593</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0254</name>
+      <pose>-76.812 -250.452 0.257 0 0 -0.7468</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0255</name>
+      <pose>-70.472 -255.332 -0.216 0 0 -1.6045</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0256</name>
+      <pose>-64.133 -260.212 -0.689 0 0 -2.4800</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0257</name>
+      <pose>-57.794 -265.091 -1.000 0 0 -2.6168</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0258</name>
+      <pose>-51.454 -269.971 -1.000 0 0 3.0060</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0259</name>
+      <pose>-45.115 -274.851 -1.000 0 0 -0.7791</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0260</name>
+      <pose>-38.776 -279.731 -1.000 0 0 2.0659</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0261</name>
+      <pose>-32.436 -284.610 -1.152 0 0 2.1250</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0262</name>
+      <pose>-26.097 -289.490 -1.424 0 0 -0.6899</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0263</name>
+      <pose>-19.757 -294.370 -1.693 0 0 2.4565</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0264</name>
+      <pose>-13.418 -299.250 -1.649 0 0 -0.4650</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0265</name>
+      <pose>-7.079 -304.130 -1.606 0 0 -1.7430</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0266</name>
+      <pose>-0.739 -309.009 -1.598 0 0 -2.8377</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0267</name>
+      <pose>5.600 -313.889 -1.668 0 0 1.1307</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0268</name>
+      <pose>11.940 -318.769 -1.684 0 0 2.0135</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0269</name>
+      <pose>325.011 -596.421 -14.231 0 0 1.9637</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0270</name>
+      <pose>133.263 -607.920 -11.086 0 0 -1.8692</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0271</name>
+      <pose>-231.160 -436.130 2.366 0 0 0.5087</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0272</name>
+      <pose>420.612 -455.970 -13.799 0 0 2.3395</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0273</name>
+      <pose>-116.453 -440.032 -2.813 0 0 -2.6462</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0274</name>
+      <pose>444.323 -103.329 -17.472 0 0 -0.6507</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0275</name>
+      <pose>-159.511 136.656 8.233 0 0 -1.2860</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0276</name>
+      <pose>-599.481 114.028 -5.801 0 0 -0.2611</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0277</name>
+      <pose>198.920 -192.284 -6.931 0 0 2.4855</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0278</name>
+      <pose>-133.512 -501.266 -0.128 0 0 -0.8473</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0279</name>
+      <pose>-87.540 -523.280 -5.353 0 0 3.0375</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0280</name>
+      <pose>527.382 -539.299 -27.437 0 0 -1.0712</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0281</name>
+      <pose>92.129 -581.684 -9.491 0 0 -0.6074</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0282</name>
+      <pose>67.488 -217.478 -0.673 0 0 -1.3464</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0283</name>
+      <pose>-210.090 -399.896 0.586 0 0 -2.5650</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0284</name>
+      <pose>-156.721 -7.032 10.824 0 0 2.7125</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0285</name>
+      <pose>79.253 -549.255 -7.548 0 0 2.9890</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0286</name>
+      <pose>293.299 -230.342 -13.091 0 0 2.5707</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0287</name>
+      <pose>157.408 -559.853 -13.513 0 0 3.1261</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0288</name>
+      <pose>121.005 -532.040 -8.146 0 0 -1.0040</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0289</name>
+      <pose>-100.887 150.090 10.435 0 0 2.8587</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0290</name>
+      <pose>-143.747 -414.940 -0.281 0 0 -2.2271</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0291</name>
+      <pose>163.552 -527.991 -11.215 0 0 0.0279</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0292</name>
+      <pose>75.881 -309.176 -1.655 0 0 1.3942</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0293</name>
+      <pose>219.345 -623.530 -21.243 0 0 2.0987</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0294</name>
+      <pose>161.367 -651.752 -11.278 0 0 -0.7345</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0295</name>
+      <pose>-201.049 -416.536 0.103 0 0 -2.2075</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0296</name>
+      <pose>-32.817 -696.575 -0.136 0 0 1.6000</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0297</name>
+      <pose>568.190 54.871 -42.911 0 0 2.3255</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0298</name>
+      <pose>474.255 -533.184 -17.180 0 0 -1.4951</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0299</name>
+      <pose>-242.858 -422.302 2.862 0 0 -2.5041</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0300</name>
+      <pose>594.723 -351.821 -40.860 0 0 -0.6721</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0301</name>
+      <pose>21.172 -496.245 -6.159 0 0 1.9312</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0302</name>
+      <pose>-111.611 151.288 9.758 0 0 2.4321</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0303</name>
+      <pose>-53.181 67.931 11.737 0 0 2.6410</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0304</name>
+      <pose>187.566 -117.656 -0.859 0 0 -0.8548</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0305</name>
+      <pose>67.343 -748.475 -5.056 0 0 1.1779</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0306</name>
+      <pose>-150.627 49.504 10.761 0 0 1.5787</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0307</name>
+      <pose>-1.107 -682.222 -3.358 0 0 2.5257</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0308</name>
+      <pose>140.406 -53.737 -1.561 0 0 -0.6158</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0309</name>
+      <pose>402.636 -428.269 -13.469 0 0 -3.0559</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0310</name>
+      <pose>-123.438 -331.259 2.440 0 0 -1.8056</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0311</name>
+      <pose>159.010 -64.625 -2.359 0 0 -0.7361</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0312</name>
+      <pose>206.870 -362.797 -9.392 0 0 -1.0034</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0313</name>
+      <pose>-30.181 -761.211 -2.197 0 0 -0.6784</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0314</name>
+      <pose>-136.803 77.029 9.659 0 0 -0.3291</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0315</name>
+      <pose>127.563 -529.440 -8.613 0 0 -2.6123</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0316</name>
+      <pose>-101.824 30.312 11.324 0 0 -0.4874</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0317</name>
+      <pose>152.752 -230.361 -4.292 0 0 2.0333</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0318</name>
+      <pose>129.521 -286.344 -4.025 0 0 -0.2540</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0319</name>
+      <pose>-115.731 -355.998 1.837 0 0 -0.6902</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0320</name>
+      <pose>71.487 87.037 5.393 0 0 -1.7249</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0321</name>
+      <pose>501.188 -546.374 -21.647 0 0 2.4214</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0322</name>
+      <pose>136.412 -517.145 -8.595 0 0 -1.9875</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0323</name>
+      <pose>-77.717 -425.682 -3.284 0 0 2.4602</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0324</name>
+      <pose>324.866 -548.635 -14.000 0 0 0.8959</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0325</name>
+      <pose>122.804 -428.989 -7.613 0 0 2.6967</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0326</name>
+      <pose>156.401 -83.982 -1.655 0 0 -1.7178</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0327</name>
+      <pose>207.044 62.784 4.131 0 0 -1.3610</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0328</name>
+      <pose>185.183 -661.678 -14.440 0 0 -0.4832</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0329</name>
+      <pose>-421.601 -278.431 -3.561 0 0 2.6230</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0330</name>
+      <pose>465.153 -523.022 -16.215 0 0 0.0204</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0331</name>
+      <pose>219.905 -117.162 -1.352 0 0 -1.1589</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0332</name>
+      <pose>-12.244 -69.933 7.451 0 0 -0.9760</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0333</name>
+      <pose>-100.140 -144.682 8.661 0 0 -1.9752</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0334</name>
+      <pose>533.945 -586.373 -27.768 0 0 0.1685</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0335</name>
+      <pose>148.477 -641.149 -9.597 0 0 3.1368</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0336</name>
+      <pose>-141.773 104.727 7.654 0 0 0.6188</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0337</name>
+      <pose>358.942 -541.833 -14.924 0 0 -1.3545</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0338</name>
+      <pose>39.028 105.953 6.785 0 0 -0.3309</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0339</name>
+      <pose>230.364 -256.805 -11.146 0 0 -1.3214</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0340</name>
+      <pose>165.454 -575.943 -16.162 0 0 -0.0016</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0341</name>
+      <pose>426.445 -545.726 -14.748 0 0 -1.7856</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0342</name>
+      <pose>-82.673 -375.032 -0.608 0 0 1.2533</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0343</name>
+      <pose>152.879 -654.159 -9.745 0 0 -0.5359</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0344</name>
+      <pose>28.170 -92.599 4.500 0 0 2.7692</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0345</name>
+      <pose>516.384 -545.690 -24.318 0 0 -2.4142</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0346</name>
+      <pose>605.266 83.655 -43.777 0 0 2.8625</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0347</name>
+      <pose>132.936 -691.458 -11.009 0 0 2.8194</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0348</name>
+      <pose>274.750 -212.503 -9.667 0 0 2.7841</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0349</name>
+      <pose>263.905 -207.391 -8.087 0 0 -0.1391</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0350</name>
+      <pose>-72.589 40.891 11.431 0 0 1.7122</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0351</name>
+      <pose>-584.149 617.081 17.000 0 0 -2.8581</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0352</name>
+      <pose>536.005 -535.785 -30.307 0 0 -1.7925</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0353</name>
+      <pose>-608.620 89.391 -11.008 0 0 1.5489</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0354</name>
+      <pose>339.951 -523.804 -13.535 0 0 -1.0381</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0355</name>
+      <pose>259.078 -101.500 -3.708 0 0 -1.8541</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0356</name>
+      <pose>148.174 -405.068 -9.056 0 0 2.7073</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0357</name>
+      <pose>46.726 -437.392 -2.879 0 0 2.1338</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0358</name>
+      <pose>228.113 -605.387 -21.621 0 0 1.7587</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0359</name>
+      <pose>-174.867 -477.809 0.887 0 0 -2.5144</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0360</name>
+      <pose>248.839 -607.863 -20.374 0 0 1.0837</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0361</name>
+      <pose>64.497 -563.488 -9.101 0 0 1.9310</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0362</name>
+      <pose>-61.152 114.253 12.000 0 0 1.0276</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0363</name>
+      <pose>466.662 -650.992 -22.614 0 0 2.6428</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0364</name>
+      <pose>-408.470 -235.215 -2.845 0 0 0.6972</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0365</name>
+      <pose>111.455 -355.560 -3.940 0 0 2.4286</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0366</name>
+      <pose>132.064 -599.851 -11.406 0 0 0.8023</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0367</name>
+      <pose>129.843 -214.077 -1.026 0 0 0.8641</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0368</name>
+      <pose>314.456 -642.603 -16.747 0 0 0.8021</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0369</name>
+      <pose>183.647 122.602 6.898 0 0 -0.6738</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0370</name>
+      <pose>446.961 -599.841 -19.282 0 0 0.0707</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0371</name>
+      <pose>452.404 -515.509 -14.934 0 0 -1.1828</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0372</name>
+      <pose>-214.822 -114.388 9.332 0 0 -1.2471</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0373</name>
+      <pose>270.618 -349.535 -12.643 0 0 1.8123</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0374</name>
+      <pose>87.579 -396.002 -3.177 0 0 -0.0377</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0375</name>
+      <pose>82.162 -465.118 -4.587 0 0 -3.1025</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0376</name>
+      <pose>403.997 -588.188 -15.000 0 0 0.1446</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0377</name>
+      <pose>591.471 -294.115 -38.785 0 0 2.8717</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0378</name>
+      <pose>197.671 48.873 4.083 0 0 2.2354</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0379</name>
+      <pose>112.078 -671.392 -7.928 0 0 2.5238</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0380</name>
+      <pose>305.119 -146.527 -9.062 0 0 -1.2197</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0381</name>
+      <pose>405.263 -581.112 -15.000 0 0 1.8795</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0382</name>
+      <pose>76.358 81.034 5.184 0 0 -2.9804</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0383</name>
+      <pose>187.001 -621.497 -17.049 0 0 2.2114</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0384</name>
+      <pose>143.237 -529.749 -9.295 0 0 2.3654</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0385</name>
+      <pose>-114.355 -373.717 1.151 0 0 -1.8680</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0386</name>
+      <pose>-209.464 -441.771 1.436 0 0 -2.0801</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0387</name>
+      <pose>123.218 -604.850 -10.698 0 0 -1.3628</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0388</name>
+      <pose>66.743 -205.744 -0.135 0 0 0.2347</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0389</name>
+      <pose>-128.136 -224.721 5.403 0 0 -0.4333</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0390</name>
+      <pose>-421.824 134.403 1.405 0 0 -2.0195</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0391</name>
+      <pose>-154.741 -55.324 10.909 0 0 -0.0042</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0392</name>
+      <pose>198.999 -231.535 -7.969 0 0 2.6116</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0393</name>
+      <pose>-21.555 -562.898 -7.248 0 0 2.9402</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0394</name>
+      <pose>284.537 -286.473 -9.776 0 0 -2.2511</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0395</name>
+      <pose>-180.491 -356.400 3.978 0 0 -0.2716</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0396</name>
+      <pose>132.254 -296.802 -4.635 0 0 -0.5648</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0397</name>
+      <pose>-486.670 -294.341 -11.956 0 0 1.5569</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0398</name>
+      <pose>-221.562 -68.290 10.955 0 0 -1.0265</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0399</name>
+      <pose>-171.601 104.445 7.208 0 0 -0.4069</pose>
+      <static>true</static>
+    </include>
+    <include>
+      <uri>model://oak_tree</uri>
+      <name>tree_0400</name>
+      <pose>231.016 -724.756 -17.000 0 0 -0.2699</pose>
+      <static>true</static>
+    </include>
+    <!-- TREES END -->
+  </world>
+</sdf>
